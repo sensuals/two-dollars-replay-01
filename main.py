@@ -104,7 +104,7 @@ ADD2_MAX = 10
 ADD2_STEP_BPS = 300 # add only 3% above the last buy price
 ADD2_UP_BPS = 600 # ... and only while the position is up 6%
 ADD2_FLOW_MIN = 1             # 20-slot net flow must reach this to add
-COIN_CAP2 = 6_000_000_000 # 0.35 SOL total cost per coin
+COIN_CAP2 = 4_000_000_000 # 0.35 SOL total cost per coin
 
 MAX_MAIN_POS = 5 # lane 1 + lane 2 (+B) cap; one slot stays for probes
 
@@ -119,7 +119,7 @@ B_STAKE = 150_000_000         # 0.15 SOL
 B_MAX_POS = 0 
 
 # --- sizing / execution ---
-EXPOSURE_CAP = 8_000_000_000 # 3.5 SOL total open cost
+EXPOSURE_CAP = 6_000_000_000 # 3.5 SOL total open cost
 MIN_BUY = 10_000_000          # 0.01 SOL: smallest buy worth sending (also the round-trip floor)
 CAP_MARGIN_BPS = 10_000       # buy at most 100% of the SDK cap (harness cap uses shifted reserves)
 BUY_SLIP_BPS = 2_000
