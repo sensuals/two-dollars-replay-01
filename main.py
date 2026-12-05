@@ -61,10 +61,10 @@ ADD1_MAX = 3
 ADD1_STEP_BPS = 1_200         # add only 12% above the last buy price
 ADD1_UP_BPS = 0               # add only while position value is up at least this
 ADD1_RQ_MAX = 60 * SOL
-ADD_MIN_GAP = 20 # minimum slots between buy fills before adding again
+ADD_MIN_GAP = 5 # minimum slots between buy fills before adding again
 DEV_SELL_IGNORE_UP_BPS = 5_000 # >0: ignore creator-sell exit while up at least this
 ADD_RQ_STEP = 0               # >0: adds trigger on reserve milestones of this size (lamports)
-ADD_MIN_RQ_DELTA = 6_000_000_000 # >0: adds require this reserve growth over 20 slots
+ADD_MIN_RQ_DELTA = 5_000_000_000 # >0: adds require this reserve growth over 20 slots
 L2_STAKE_HI_DELTA = 0         # >0: reserve growth at/above this uses L2_STAKE_HI
 L2_STAKE_HI = 0
 RQ_TRAIL_BPS = 0              # >0: exit when reserve falls this far from its peak while held
@@ -101,8 +101,8 @@ L2_REQUIRE_FAST = 0           # 1 = coin must be a fast accumulator (reach3 <= 1
 STAKE2 = 200_000_000 # 0.05 SOL initial
 ADD2_SOL = 5_000_000_000 
 ADD2_MAX = 10 
-ADD2_STEP_BPS = 2_000 # add only 5% above the last buy price
-ADD2_UP_BPS = 3_000 # ... and only while the position is up 15%
+ADD2_STEP_BPS = 300 # add only 3% above the last buy price
+ADD2_UP_BPS = 600 # ... and only while the position is up 6%
 ADD2_FLOW_MIN = 1             # 20-slot net flow must reach this to add
 COIN_CAP2 = 6_000_000_000 # 0.35 SOL total cost per coin
 
@@ -121,7 +121,7 @@ B_MAX_POS = 0
 # --- sizing / execution ---
 EXPOSURE_CAP = 8_000_000_000 # 3.5 SOL total open cost
 MIN_BUY = 10_000_000          # 0.01 SOL: smallest buy worth sending (also the round-trip floor)
-CAP_MARGIN_BPS = 9_700        # buy at most 97% of the SDK cap (harness cap uses shifted reserves)
+CAP_MARGIN_BPS = 10_000       # buy at most 100% of the SDK cap (harness cap uses shifted reserves)
 BUY_SLIP_BPS = 2_000
 SELL_SLIP_BPS = 10_000
 SELL_CAP_RQ_BPS = 9_000       # cap a sell's quote-out at 90% of the real reserve
